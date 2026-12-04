@@ -35,9 +35,6 @@ export default function About() {
                       <div className="elementor-element elementor-element-6daccca8 e-flex e-con-boxed e-con e-child" data-id="6daccca8" data-element_type="container" data-e-type="container">
                         <div className="e-con-inner" />
                       </div>
-                      <div className="elementor-element elementor-element-35b1842a e-flex e-con-boxed e-con e-child" data-id="35b1842a" data-element_type="container" data-e-type="container">
-                        <div className="e-con-inner" />
-                      </div>
                     </NestedCarousel>
                   </div>
                 </div>
