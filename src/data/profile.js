@@ -33,6 +33,22 @@ export const projects = [
       'Uniswap V4 hook that sets each swap\'s LP fee from recent price volatility and charges extra for swaps that reverse direction inside one block. Tested with fuzz and invariant suites against a real PoolManager and on an Ethereum mainnet fork, and backtested on 30 days of real ETH/USDC swaps (47,549 swaps, $137.3M). Not audited. Solidity · Foundry · Uniswap V4',
   },
   {
+    category: 'web3',
+    title: 'SpendShield',
+    image: '/assets/images/projects/spendshield.jpg',
+    link: { label: 'GitHub ↗', href: 'https://github.com/macjayz/spendshield' },
+    description:
+      'A vault that gives an AI agent a scoped, revocable spending allowance instead of a wallet: a cap per payment, a daily budget, approved merchants and an expiry, all enforced by the contract. In the live demo a prompt-injected agent tries to pay an attacker; every attempt reverts on chain and the third strike locks the agent out with no human involved. Ships as an MCP server so any MCP-capable AI can pay through it. Solidity · Foundry · TypeScript · Next.js · viem · MCP',
+  },
+  {
+    category: 'web3',
+    title: 'SwapGuard',
+    image: '/assets/images/projects/swapguard.jpg',
+    link: { label: 'GitHub ↗', href: 'https://github.com/macjayz/swapguard' },
+    description:
+      'The trading side of SpendShield, built at ETHGlobal Agentic Markets. An AI agent may swap the owner\'s tokens only within allowlists, per-swap and daily caps and a slippage floor; the output always returns to the owner\'s vault, and three blocked swaps lock the agent out. Runs on Uniswap v4 (Sepolia) and SaucerSwap (Hedera), with a Claude trader that logs each decision to HCS. 20 tests on a real v4 PoolManager, including fuzz tests. Solidity · Foundry · Uniswap V4 · Hedera · TypeScript',
+  },
+  {
     category: 'products',
     title: 'InkKrystal',
     image: '/assets/images/projects/inkkrystal.jpg',
